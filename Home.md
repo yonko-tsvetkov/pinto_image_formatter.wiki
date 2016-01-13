@@ -23,8 +23,6 @@ The size of the image block is customizable and can be changed through the Image
 There are options to link the image to file or content.
 Image titles are shown as image caption. To do so, the title attribute should be enabled from Manage Fields page » Edit of the desired field and under IMAGE FIELD SETTINGS select Number of values users can enter for this field.
 
-![Configuration](http://demo7.yonko-tsvetkov.com/configuration.jpg)
-
 Pinto can display the big images organised into colorbox gallery. This option requires the module Colorbox to be enabled. When it's enabled, the relevant format option will be displayed under Link to in Format settings.
 
 Go to JQuery Update configuration page under Configuration » Development and select which version of jQuery to use on the site (it should be at least 1.7).
@@ -34,4 +32,4 @@ Check your Status report page for conflicts and resolve if any exists.
 After that, go to Manage display of the Content Type and under Format select: Pinto.
 Customizations can be done through Format settings of Pinto.
 
-See README.txt for more information.
+![Configuration](http://demo7.yonko-tsvetkov.com/configuration.jpg)
