@@ -2,6 +2,8 @@ Overview
 
 Pinto Image Formatter enables users to create pinterest-like image galleries and responsive grid layouts by using jQuery plugin [Pinto.js](https://github.com/MaxLawrence/Pinto) with [Colorbox](https://www.drupal.org/project/colorbox) gallery option.
 
+[Demo site](http://demo7.yonko-tsvetkov.com/pinto-image-formatter)
+
 Installation
 
 Download and copy to your modules directory - Pinto Image Formatter,
