@@ -2,9 +2,9 @@ Overview
 
 Pinto Image Formatter is a Drupal 7 module that enables users to create pinterest-like image galleries and responsive grid layouts by using jQuery plugin [Pinto.js](https://github.com/MaxLawrence/Pinto) with [Colorbox](https://www.drupal.org/project/colorbox) gallery option.
 
-![Overview](http://demo7.yonko-tsvetkov.com/overview.jpg)
+![Overview](http://pinto.webriddle.com/overview.jpg)
 
-[Demo site](http://demo7.yonko-tsvetkov.com/pinto-image-formatter)
+[Demo site](http://pinto.webriddle.com/)
 
 Installation
 
@@ -32,4 +32,4 @@ Check your Status report page for conflicts and resolve if any exists.
 After that, go to Manage display of the Content Type and under Format select: Pinto.
 Customizations can be done through Format settings of Pinto.
 
-![Configuration](http://demo7.yonko-tsvetkov.com/configuration.jpg)
+![Configuration](http://pinto.webriddle.com/configuration.jpg)
